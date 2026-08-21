@@ -1,0 +1,1498 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>İstanbul Hasta Bakıcı & Özel Hemşire | 7/24 Evde Bakım</title>
+
+<meta name="description" content="İstanbul hasta bakıcı, özel hemşire, yaşlı bakımı, hasta bakımı ve evde refakat hizmetleri. 7/24 telefon ve WhatsApp iletişimi.">
+
+<meta name="keywords" content="İstanbul hasta bakıcı, hasta bakıcı İstanbul, özel hemşire İstanbul, yaşlı bakıcı, hasta bakımı, evde bakım, refakatçi, gece bakıcısı, gündüz bakıcısı, hemşire, saturasyon ölçümü, tansiyon ölçümü">
+
+<meta name="author" content="İstanbul Hasta Bakıcı">
+
+<meta name="robots" content="index, follow">
+
+<link rel="canonical" href="https://beykozusul-debug.github.io/beykozusu/">
+
+<meta property="og:title" content="İstanbul Hasta Bakıcı & Özel Hemşire">
+
+<meta property="og:description" content="İstanbul genelinde hasta bakıcı, özel hemşire, yaşlı bakımı ve evde refakat hizmetleri. 7/24 iletişim.">
+
+<meta property="og:type" content="website">
+
+<meta property="og:url" content="https://beykozusul-debug.github.io/beykozusu/">
+
+<meta property="og:locale" content="tr_TR">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial,Helvetica,sans-serif;
+    line-height:1.6;
+    color:#17324d;
+    background:#f4f8fb;
+}
+
+a{
+    text-decoration:none;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+.container{
+    width:92%;
+    max-width:1180px;
+    margin:auto;
+}
+
+/* ÜST BAR */
+
+.topbar{
+    background:#082f49;
+    color:white;
+    text-align:center;
+    padding:10px 15px;
+    font-size:14px;
+    font-weight:600;
+}
+
+/* HEADER */
+
+header{
+    background:white;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 2px 18px rgba(0,0,0,.08);
+}
+
+.nav{
+    min-height:74px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:20px;
+}
+
+.logo{
+    color:#0d3b5a;
+    font-size:21px;
+    font-weight:800;
+}
+
+.logo span{
+    color:#159a9c;
+}
+
+.menu{
+    display:flex;
+    gap:18px;
+    align-items:center;
+}
+
+.menu a{
+    color:#24445c;
+    font-weight:600;
+    font-size:14px;
+}
+
+.menu a:hover{
+    color:#159a9c;
+}
+
+/* HERO */
+
+.hero{
+    min-height:680px;
+    display:flex;
+    align-items:center;
+    color:white;
+
+    background:
+    linear-gradient(
+        rgba(5,38,58,.70),
+        rgba(5,38,58,.70)
+    ),
+    url("https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=1800&q=85")
+    center/cover;
+}
+
+.hero-content{
+    max-width:780px;
+    padding:90px 0;
+}
+
+.badge{
+    display:inline-block;
+    background:#159a9c;
+    padding:9px 17px;
+    border-radius:30px;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.hero h1{
+    font-size:clamp(38px,6vw,64px);
+    line-height:1.06;
+    margin-bottom:22px;
+}
+
+.hero p{
+    font-size:20px;
+    max-width:700px;
+    margin-bottom:30px;
+    color:#edf7fa;
+}
+
+.buttons{
+    display:flex;
+    gap:14px;
+    flex-wrap:wrap;
+}
+
+.btn{
+    display:inline-block;
+    border:0;
+    cursor:pointer;
+    padding:15px 23px;
+    border-radius:11px;
+    font-weight:bold;
+    transition:.2s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+.btn-primary{
+    background:#159a9c;
+    color:white;
+}
+
+.btn-light{
+    background:white;
+    color:#0d3b5a;
+}
+
+/* SECTIONS */
+
+section{
+    padding:80px 0;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:48px;
+}
+
+.section-title h2{
+    font-size:38px;
+    color:#0d3b5a;
+    margin-bottom:10px;
+}
+
+.section-title p{
+    color:#607587;
+    font-size:17px;
+}
+
+/* HİZMETLER */
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:22px;
+}
+
+.card{
+    background:white;
+    border-radius:20px;
+    padding:30px 23px;
+    box-shadow:0 8px 30px rgba(18,60,89,.08);
+    transition:.25s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+}
+
+.icon{
+    width:62px;
+    height:62px;
+    border-radius:17px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:#e4f7f7;
+    font-size:30px;
+    margin-bottom:20px;
+}
+
+.card h3{
+    color:#0d3b5a;
+    margin-bottom:10px;
+    font-size:21px;
+}
+
+.card p{
+    color:#607587;
+}
+
+/* HAKKIMIZDA */
+
+.about{
+    background:white;
+}
+
+.about-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    align-items:center;
+}
+
+.about-img{
+    width:100%;
+    min-height:470px;
+    object-fit:cover;
+    border-radius:24px;
+}
+
+.about-text h2{
+    font-size:40px;
+    margin-bottom:20px;
+    color:#0d3b5a;
+}
+
+.about-text p{
+    color:#607587;
+    margin-bottom:18px;
+    font-size:17px;
+}
+
+.features{
+    list-style:none;
+}
+
+.features li{
+    margin:13px 0;
+    font-weight:600;
+    color:#17324d;
+}
+
+/* ÖZEL BAKIM */
+
+.monitor-section{
+    background:#eef7fa;
+}
+
+.monitor-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:22px;
+}
+
+.monitor-card{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 7px 25px rgba(18,60,89,.08);
+}
+
+.monitor-card img{
+    width:100%;
+    height:230px;
+    object-fit:cover;
+}
+
+.monitor-content{
+    padding:24px;
+}
+
+.monitor-content h3{
+    color:#0d3b5a;
+    margin-bottom:10px;
+}
+
+.monitor-content p{
+    color:#607587;
+}
+
+/* GÜVEN */
+
+.trust{
+    background:#0d3b5a;
+    color:white;
+}
+
+.trust .section-title h2{
+    color:white;
+}
+
+.trust .section-title p{
+    color:#d7e8ef;
+}
+
+.trust-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.trust-box{
+    text-align:center;
+    padding:30px 15px;
+    background:rgba(255,255,255,.06);
+    border-radius:18px;
+}
+
+.trust-box strong{
+    display:block;
+    font-size:34px;
+    color:#65d6d4;
+    margin-bottom:5px;
+}
+
+/* GALERİ */
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:17px;
+}
+
+.gallery-item{
+    position:relative;
+    overflow:hidden;
+    border-radius:18px;
+}
+
+.gallery-item img{
+    width:100%;
+    height:270px;
+    object-fit:cover;
+    transition:.3s;
+}
+
+.gallery-item:hover img{
+    transform:scale(1.05);
+}
+
+.gallery-caption{
+    position:absolute;
+    bottom:0;
+    left:0;
+    right:0;
+    padding:35px 18px 15px;
+    color:white;
+    font-weight:bold;
+    background:linear-gradient(transparent,rgba(0,0,0,.75));
+}
+
+/* YORUMLAR */
+
+.reviews{
+    background:white;
+}
+
+.review-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:22px;
+}
+
+.review{
+    background:#f5f9fc;
+    padding:27px;
+    border-radius:19px;
+}
+
+.stars{
+    color:#f4b400;
+    font-size:21px;
+    margin-bottom:10px;
+}
+
+.review p{
+    color:#536b7c;
+    margin-bottom:16px;
+}
+
+.review strong{
+    color:#0d3b5a;
+}
+
+/* SSS */
+
+.faq{
+    max-width:850px;
+    margin:auto;
+}
+
+details{
+    background:white;
+    margin-bottom:13px;
+    border-radius:13px;
+    padding:19px 21px;
+    box-shadow:0 4px 15px rgba(0,0,0,.05);
+}
+
+summary{
+    cursor:pointer;
+    font-weight:bold;
+    color:#0d3b5a;
+}
+
+details p{
+    margin-top:13px;
+    color:#607587;
+}
+
+/* İLETİŞİM */
+
+.contact{
+    background:#0d3b5a;
+    color:white;
+}
+
+.contact-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:45px;
+    align-items:center;
+}
+
+.contact h2{
+    font-size:40px;
+    margin-bottom:16px;
+}
+
+.contact p{
+    color:#dcecf3;
+    font-size:17px;
+}
+
+.contact-card{
+    background:white;
+    color:#17324d;
+    padding:32px;
+    border-radius:22px;
+}
+
+.contact-card h3{
+    margin-bottom:15px;
+    color:#0d3b5a;
+}
+
+.contact-link{
+    display:block;
+    padding:15px;
+    margin:11px 0;
+    background:#eef7fa;
+    border-radius:11px;
+    color:#0d3b5a;
+    font-weight:bold;
+}
+
+.contact-link:hover{
+    background:#dff2f4;
+}
+
+/* ALT BİLGİ */
+
+footer{
+    background:#08293d;
+    color:#c8d9e2;
+    text-align:center;
+    padding:32px 15px;
+}
+
+footer a{
+    color:#8de0df;
+}
+
+/* SABİT WHATSAPP */
+
+.whatsapp-fixed{
+    position:fixed;
+    right:18px;
+    bottom:18px;
+    z-index:2000;
+    background:#25D366;
+    color:white;
+    padding:14px 19px;
+    border-radius:50px;
+    font-weight:bold;
+    box-shadow:0 5px 20px rgba(0,0,0,.25);
+}
+
+/* MOBİL */
+
+@media(max-width:900px){
+
+    .menu{
+        display:none;
+    }
+
+    .services{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .about-grid,
+    .contact-grid{
+        grid-template-columns:1fr;
+    }
+
+    .monitor-grid{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .trust-grid{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .review-grid{
+        grid-template-columns:1fr;
+    }
+
+    .gallery{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .hero{
+        min-height:650px;
+    }
+}
+
+@media(max-width:560px){
+
+    .services,
+    .gallery,
+    .monitor-grid,
+    .trust-grid{
+        grid-template-columns:1fr;
+    }
+
+    .gallery-item img{
+        height:250px;
+    }
+
+    section{
+        padding:58px 0;
+    }
+
+    .section-title h2{
+        font-size:30px;
+    }
+
+    .about-text h2,
+    .contact h2{
+        font-size:31px;
+    }
+
+    .hero h1{
+        font-size:39px;
+    }
+
+    .hero p{
+        font-size:17px;
+    }
+
+    .whatsapp-fixed{
+        right:12px;
+        bottom:12px;
+    }
+}
+
+</style>
+
+<!-- GOOGLE / ARAMA MOTORLARI İÇİN YAPISAL VERİ -->
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"LocalBusiness",
+  "name":"İstanbul Hasta Bakıcı & Özel Hemşire",
+  "description":"İstanbul genelinde hasta bakıcı, özel hemşire, yaşlı bakımı ve evde refakat hizmetleri.",
+  "telephone":"+905519369774",
+  "url":"https://beykozusul-debug.github.io/beykozusu/",
+  "areaServed":{
+    "@type":"City",
+    "name":"İstanbul"
+  },
+  "serviceType":[
+    "Hasta Bakımı",
+    "Hasta Bakıcı",
+    "Özel Hemşire",
+    "Yaşlı Bakımı",
+    "Evde Refakat"
+  ]
+}
+</script>
+
+</head>
+
+<body>
+
+<div class="topbar">
+    İstanbul genelinde hasta bakıcı ve özel hemşire hizmeti • 7/24 iletişim
+</div>
+
+<header>
+
+<div class="container nav">
+
+<a class="logo" href="#anasayfa">
+    İstanbul <span>Hasta Bakıcı</span>
+</a>
+
+<nav class="menu">
+
+<a href="#hizmetler">Hizmetler</a>
+
+<a href="#hakkimizda">Hakkımızda</a>
+
+<a href="#bakim">Bakım</a>
+
+<a href="#galeri">Galeri</a>
+
+<a href="#yorumlar">Yorumlar</a>
+
+<a href="#sss">SSS</a>
+
+<a href="#iletisim">İletişim</a>
+
+</nav>
+
+</div>
+
+</header>
+
+<main>
+
+<!-- ANA SAYFA -->
+
+<section class="hero" id="anasayfa">
+
+<div class="container">
+
+<div class="hero-content">
+
+<span class="badge">
+7/24 Hasta Bakım Desteği
+</span>
+
+<h1>
+İstanbul Hasta Bakıcı & Özel Hemşire
+</h1>
+
+<p>
+Hasta, yaşlı ve refakat ihtiyacı olan yakınlarınız
+için İstanbul genelinde bakım ve refakat desteği.
+Bilgi almak için hemen telefon veya WhatsApp üzerinden
+iletişime geçebilirsiniz.
+</p>
+
+<div class="buttons">
+
+<a class="btn btn-primary"
+href="tel:+905519369774">
+📞 Hemen Ara
+</a>
+
+<a class="btn btn-light"
+href="https://wa.me/905519369774"
+target="_blank"
+rel="noopener">
+💬 WhatsApp'tan Yaz
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- HİZMETLER -->
+
+<section id="hizmetler">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2>İstanbul Hasta Bakım Hizmetleri</h2>
+
+<p>
+Hasta, yaşlı ve refakat ihtiyaçlarına uygun bakım desteği
+</p>
+
+</div>
+
+<div class="services">
+
+<div class="card">
+
+<div class="icon">👩‍⚕️</div>
+
+<h3>Özel Hemşire</h3>
+
+<p>
+Evde ihtiyaç duyulan hemşirelik ve bakım hizmetleri
+hakkında bilgi ve yönlendirme.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<div class="icon">🏥</div>
+
+<h3>Hasta Bakımı</h3>
+
+<p>
+Hastaların günlük bakım, refakat ve yaşam desteği
+ihtiyaçlarına yönelik hizmetler.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<div class="icon">👵</div>
+
+<h3>Yaşlı Bakımı</h3>
+
+<p>
+Yaşlı bireylerin günlük yaşamlarında düzenli,
+özenli ve güvenli bakım desteği.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<div class="icon">🏠</div>
+
+<h3>Evde Refakat</h3>
+
+<p>
+Evde veya ihtiyaç halinde günlük yaşam ve refakat
+desteği.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- HAKKIMIZDA -->
+
+<section class="about" id="hakkimizda">
+
+<div class="container about-grid">
+
+<img
+class="about-img"
+src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1200&q=85"
+alt="İstanbul evde bakım ve hemşire hizmeti"
+loading="lazy"
+>
+
+<div class="about-text">
+
+<h2>
+Yakınlarınız İçin Bakım Desteği
+</h2>
+
+<p>
+Hasta ve yaşlı bakımında güven, iletişim ve düzenli ilgi
+önemlidir.
+</p>
+
+<p>
+İstanbul genelinde hasta bakıcı, özel hemşire,
+yaşlı bakımı ve evde refakat ihtiyaçları için
+iletişime geçebilirsiniz.
+</p>
+
+<ul class="features">
+
+<li>✓ İstanbul genelinde hizmet</li>
+
+<li>✓ 7/24 iletişim</li>
+
+<li>✓ Telefon ve WhatsApp iletişimi</li>
+
+<li>✓ İhtiyaca uygun bakım desteği</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- TIBBİ BAKIM / ÖLÇÜMLER -->
+
+<section class="monitor-section" id="bakim">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2>Evde Bakım ve Sağlık Takibi</h2>
+
+<p>
+İhtiyaca göre günlük bakım ve sağlık takibinde kullanılan
+temel ölçüm cihazları
+</p>
+
+</div>
+
+<div class="monitor-grid">
+
+
+<div class="monitor-card">
+
+<img
+src="https://images.unsplash.com/photo-1584982751601-97dcc096659c?auto=format&fit=crop&w=900&q=85"
+alt="Hemşire hastanın sağlık kontrolünü yapıyor"
+loading="lazy"
+>
+
+<div class="monitor-content">
+
+<h3>👩‍⚕️ Hemşirelik Desteği</h3>
+
+<p>
+İhtiyaca göre profesyonel sağlık ve bakım desteği
+hakkında bilgi almak için iletişime geçebilirsiniz.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="monitor-card">
+
+<img
+src="https://images.unsplash.com/photo-1559757175-0eb30cd8c063?auto=format&fit=crop&w=900&q=85"
+alt="Hasta bakımında sağlık kontrolü"
+loading="lazy"
+>
+
+<div class="monitor-content">
+
+<h3>❤️ Nabız Takibi</h3>
+
+<p>
+Uygun durumlarda sağlık takibinde kullanılan ölçüm
+cihazları hakkında bilgi ve yönlendirme.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="monitor-card">
+
+<img
+src="https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=900&q=85"
+alt="Evde hasta bakım hizmeti"
+loading="lazy"
+>
+
+<div class="monitor-content">
+
+<h3>🫁 Saturasyon Ölçümü</h3>
+
+<p>
+Oksijen satürasyonu gibi temel ölçümlerin takibi
+gerektiğinde uygun sağlık desteği için iletişime geçin.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="monitor-card">
+
+<img
+src="https://images.unsplash.com/photo-1631815588090-d4bfec5b1ccb?auto=format&fit=crop&w=900&q=85"
+alt="Tansiyon ölçümü ve hasta bakımı"
+loading="lazy"
+>
+
+<div class="monitor-content">
+
+<h3>🩺 Tansiyon Takibi</h3>
+
+<p>
+Evde bakım sürecinde tansiyon ölçümü ve günlük takip
+ihtiyaçları hakkında bilgi alabilirsiniz.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="monitor-card">
+
+<img
+src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=900&q=85"
+alt="Hemşire ve yaşlı hasta bakımı"
+loading="lazy"
+>
+
+<div class="monitor-content">
+
+<h3>👵 Yaşlı Bakımı</h3>
+
+<p>
+Yaşlı bireylerin günlük yaşamlarında bakım ve refakat
+desteği.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="monitor-card">
+
+<img
+src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=900&q=85"
+alt="Evde sağlık ve hasta bakım hizmeti"
+loading="lazy"
+>
+
+<div class="monitor-content">
+
+<h3>🏠 Evde Bakım</h3>
+
+<p>
+Ev ortamında ihtiyaç duyulan bakım ve refakat hizmetleri
+için iletişim kurabilirsiniz.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- NEDEN BİZ -->
+
+<section class="trust">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2>Neden Bizi Tercih Edebilirsiniz?</h2>
+
+<p>
+Bakım sürecinde iletişim ve ihtiyaçlara uygun hizmet
+önemlidir.
+</p>
+
+</div>
+
+<div class="trust-grid">
+
+<div class="trust-box">
+
+<strong>7/24</strong>
+
+<span>
+İletişim
+</span>
+
+</div>
+
+
+<div class="trust-box">
+
+<strong>İstanbul</strong>
+
+<span>
+Genelinde hizmet
+</span>
+
+</div>
+
+
+<div class="trust-box">
+
+<strong>4+</strong>
+
+<span>
+Ana hizmet alanı
+</span>
+
+</div>
+
+
+<div class="trust-box">
+
+<strong>💬</strong>
+
+<span>
+WhatsApp desteği
+</span>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- GALERİ -->
+
+<section id="galeri">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2>Hasta Bakım ve Hemşirelik Galerisi</h2>
+
+<p>
+Evde bakım, hemşirelik ve hasta destek hizmetlerinden
+görseller
+</p>
+
+</div>
+
+<div class="gallery">
+
+
+<div class="gallery-item">
+
+<img
+src="https://images.unsplash.com/photo-1584982751601-97dcc096659c?auto=format&fit=crop&w=1000&q=85"
+alt="Hemşire hasta bakımı"
+loading="lazy"
+>
+
+<div class="gallery-caption">
+Hemşirelik Desteği
+</div>
+
+</div>
+
+
+<div class="gallery-item">
+
+<img
+src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?auto=format&fit=crop&w=1000&q=85"
+alt="Evde hasta bakım hizmeti"
+loading="lazy"
+>
+
+<div class="gallery-caption">
+Hasta Bakımı
+</div>
+
+</div>
+
+
+<div class="gallery-item">
+
+<img
+src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1000&q=85"
+alt="Hemşire ve yaşlı hasta"
+loading="lazy"
+>
+
+<div class="gallery-caption">
+Yaşlı Bakımı
+</div>
+
+</div>
+
+
+<div class="gallery-item">
+
+<img
+src="https://images.unsplash.com/photo-1631815588090-d4bfec5b1ccb?auto=format&fit=crop&w=1000&q=85"
+alt="Tansiyon ölçümü"
+loading="lazy"
+>
+
+<div class="gallery-caption">
+Tansiyon Takibi
+</div>
+
+</div>
+
+
+<div class="gallery-item">
+
+<img
+src="https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=1000&q=85"
+alt="Hasta ile ilgilenen sağlık çalışanı"
+loading="lazy"
+>
+
+<div class="gallery-caption">
+Evde Refakat
+</div>
+
+</div>
+
+
+<div class="gallery-item">
+
+<img
+src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1000&q=85"
+alt="Evde sağlık hizmeti"
+loading="lazy"
+>
+
+<div class="gallery-caption">
+Evde Bakım
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- YORUMLAR -->
+
+<section class="reviews" id="yorumlar">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2>Hasta Yakınlarının Görüşleri</h2>
+
+<p>
+Hizmet deneyimleri hakkında örnek değerlendirmeler
+</p>
+
+</div>
+
+<div class="review-grid">
+
+
+<div class="review">
+
+<div class="stars">
+★★★★★
+</div>
+
+<p>
+“İletişim konusunda hızlı dönüş aldık. Bakım ihtiyacımız
+hakkında detaylı bilgi verildi.”
+</p>
+
+<strong>
+Hasta Yakını
+</strong>
+
+</div>
+
+
+<div class="review">
+
+<div class="stars">
+★★★★★
+</div>
+
+<p>
+“Yaşlı bakımımız için görüşme yaptık. İhtiyacımıza uygun
+seçenekler konusunda yardımcı oldular.”
+</p>
+
+<strong>
+Hasta Yakını
+</strong>
+
+</div>
+
+
+<div class="review">
+
+<div class="stars">
+★★★★★
+</div>
+
+<p>
+“WhatsApp üzerinden hızlı şekilde iletişim kurabildik.
+Sorularımıza cevap aldık.”
+</p>
+
+<strong>
+Hasta Yakını
+</strong>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- SSS -->
+
+<section id="sss">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2>Sık Sorulan Sorular</h2>
+
+<p>
+Hasta bakıcı ve özel hemşire hizmetleri hakkında
+merak edilenler
+</p>
+
+</div>
+
+<div class="faq">
+
+
+<details>
+
+<summary>
+İstanbul'un hangi bölgelerinde hizmet veriyorsunuz?
+</summary>
+
+<p>
+İstanbul genelindeki hasta bakıcı, yaşlı bakımı,
+özel hemşire ve refakat ihtiyaçları için iletişime
+geçebilirsiniz. Uygunluk ve hizmet detayları için
+telefon veya WhatsApp üzerinden bilgi alabilirsiniz.
+</p>
+
+</details>
+
+
+<details>
+
+<summary>
+Hasta bakıcı hizmeti için nasıl iletişime geçebilirim?
+</summary>
+
+<p>
+Telefon numaramızdan arayabilir veya WhatsApp
+üzerinden mesaj gönderebilirsiniz.
+</p>
+
+</details>
+
+
+<details>
+
+<summary>
+Gece hasta bakıcısı hizmeti var mı?
+</summary>
+
+<p>
+Gece bakım ve refakat ihtiyacınız için hizmet
+uygunluğunu telefon veya WhatsApp üzerinden
+sorabilirsiniz.
+</p>
+
+</details>
+
+
+<details>
+
+<summary>
+Yaşlı bakım hizmeti hakkında nasıl bilgi alabilirim?
+</summary>
+
+<p>
+Yaşlı kişinin ihtiyaçlarını ve bakım süresini
+belirterek bizimle iletişime geçebilirsiniz.
+</p>
+
+</details>
+
+
+<details>
+
+<summary>
+Özel hemşire hizmeti hakkında bilgi alabilir miyim?
+</summary>
+
+<p>
+İhtiyaç duyduğunuz hemşirelik desteğini belirterek
+telefon veya WhatsApp üzerinden bilgi alabilirsiniz.
+</p>
+
+</details>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- İLETİŞİM -->
+
+<section class="contact" id="iletisim">
+
+<div class="container contact-grid">
+
+<div>
+
+<h2>
+Hasta Bakıcı veya Özel Hemşire Arıyorsanız
+</h2>
+
+<p>
+İstanbul genelinde hasta bakıcı, yaşlı bakımı,
+evde refakat veya özel hemşire hizmeti hakkında
+bilgi almak için bizimle iletişime geçebilirsiniz.
+</p>
+
+<br>
+
+<p>
+📞 Telefon ve 💬 WhatsApp üzerinden ulaşabilirsiniz.
+</p>
+
+</div>
+
+
+<div class="contact-card">
+
+<h3>
+Hemen İletişime Geçin
+</h3>
+
+
+<a class="contact-link"
+href="tel:+905519369774">
+
+📞 0551 936 97 74
+
+</a>
+
+
+<a class="contact-link"
+href="https://wa.me/905519369774"
+target="_blank"
+rel="noopener">
+
+💬 WhatsApp'tan Mesaj Gönder
+
+</a>
+
+
+<p>
+7/24 iletişim
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>
+© 2026 İstanbul Hasta Bakıcı & Özel Hemşire
+</p>
+
+<p>
+Hasta Bakıcı • Özel Hemşire • Yaşlı Bakımı • Evde Refakat
+</p>
+
+<br>
+
+<p>
+<a href="#anasayfa">
+Ana Sayfa
+</a>
+&nbsp; | &nbsp;
+
+<a href="#hizmetler">
+Hizmetler
+</a>
+&nbsp; | &nbsp;
+
+<a href="#iletisim">
+İletişim
+</a>
+</p>
+
+</footer>
+
+
+<!-- SABİT WHATSAPP BUTONU -->
+
+<a
+class="whatsapp-fixed"
+href="https://wa.me/905519369774"
+target="_blank"
+rel="noopener"
+aria-label="WhatsApp üzerinden iletişim">
+
+💬 WhatsApp
+
+</a>
+
+</body>
+</html>
